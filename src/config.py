@@ -1,5 +1,5 @@
 """
-Configuration file for ESC-50 audio separation project.
+Configuration file for Text-Queried, Time-Selective Audio Separation.
 Contains paths, audio parameters, and helper functions.
 """
 import csv

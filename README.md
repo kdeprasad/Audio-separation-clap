@@ -1,6 +1,6 @@
-# Time-Selective, Text-Guided Audio Separation System
+# Text-Queried, Time-Selective Audio Separation via CLAP-Conditioned Spectrogram Diffusion
 
-A student-friendly machine learning system for audio editing that allows users to isolate ("keep") or suppress ("remove") specific sounds from audio mixtures, guided by natural language text prompts. The key novelty is **time-selective editing** - edits are applied only within user-specified time windows, leaving the rest of the audio untouched.
+A machine learning system for audio editing that allows users to isolate ("keep") or suppress ("remove") specific sounds from audio mixtures, guided by natural language text prompts. The key novelty is **time-selective editing** - edits are applied only within user-specified time windows, leaving the rest of the audio untouched.
 
 ## 🎯 Project Overview
 
